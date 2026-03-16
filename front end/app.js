@@ -1,7 +1,9 @@
 // Global variables
 let currentUser = null;
 let token = localStorage.getItem('token');
-const API_BASE = 'https://performance-review-system.onrender.com/api';
+const API_BASE = (window.__APP_CONFIG__ && window.__APP_CONFIG__.apiBase)
+    ? window.__APP_CONFIG__.apiBase
+    : 'https://performance-review-system.onrender.com/api';
 let hrDashboardSelectedMonth = null;
 let employeeModalMonthContext = null;
 let employeesSectionMode = 'management';
